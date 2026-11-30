@@ -1,7 +1,19 @@
-@"
+# Dependencies
 node_modules/
+
+# Environment files (secrets)
 .env
 .env.*
+
+# Build output
 dist/
 build/
-"@ | Out-File -Encoding utf8 .gitignore
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
